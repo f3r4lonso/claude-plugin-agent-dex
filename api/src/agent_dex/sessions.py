@@ -12,6 +12,7 @@ import json
 import time
 import uuid
 from collections.abc import Callable
+from dataclasses import dataclass
 from typing import Any
 
 from claude_agent_sdk import (
@@ -28,6 +29,7 @@ from claude_agent_sdk import (
     UserMessage,
 )
 
+from .agent_editor.catalog import load_catalog
 from .config import MAX_BUDGET_CAP_USD, MAX_MESSAGE_CHARS, MAX_TURNS_CAP, Settings
 from .discovery import Resource
 from .hub import Hub
@@ -42,6 +44,43 @@ LIMIT_MESSAGES = {
     "error_max_turns": "Se alcanzó el máximo de turnos configurado.",
     "error_max_budget_usd": "Se alcanzó el presupuesto máximo configurado.",
 }
+
+
+@dataclass
+class DraftAgent:
+    """An agent defined in memory (the editor's unsaved draft); never written to disk."""
+
+    name: str
+    body: str
+    model: str | None
+    tools: list[str] | None
+    description: str = ""
+    kind: str = "agent"
+
+    @property
+    def id(self) -> str:
+        return f"draft:{self.name}"
+
+
+def effective_tools(tools: list[str] | None, catalog: dict[str, Any]) -> list[str]:
+    """Declared tools limited to the safe read-only set (readonly and no network/commands/external).
+
+    No declared list -> the default read-only tools; a list without any safe tool -> none.
+    """
+    if not tools:
+        return list(READ_ONLY_TOOLS)
+    safe = {
+        t["name"].lower(): t["name"]
+        for t in catalog.get("tools", [])
+        if t.get("readonly") is True and t.get("grants") in ("none", "files")
+    }
+    out: list[str] = []
+    for entry in tools:
+        for part in str(entry).split(","):
+            name = safe.get(part.strip().lower())
+            if name and name not in out:
+                out.append(name)
+    return out
 
 
 class SessionError(Exception):
@@ -76,7 +115,7 @@ class Session:
     def __init__(
         self,
         manager: SessionManager,
-        agent: Resource,
+        agent: Resource | DraftAgent,
         kind: str,
         policy: str,
         max_turns: int,
@@ -98,12 +137,22 @@ class Session:
         self.turns = 0
         self.final_text = ""
         self.workflow_run_id: str | None = None
+        self.draft_of: str | None = None  # saved agent id a draft (test) session started from
         self.events: list[dict[str, Any]] = []
         self.done = asyncio.Event()
         self._inputs: asyncio.Queue[str | None] = asyncio.Queue()
         self._client: Any = None
         self._task: asyncio.Task | None = None
         self._pending_permissions = 0
+
+    @property
+    def claims_hub(self) -> bool:
+        """Draft (test) sessions never touch the Sala's live agent status."""
+        return not isinstance(self.agent, DraftAgent)
+
+    @property
+    def display_name(self) -> str:
+        return self.agent.name if self.claims_hub else f"(prueba) {self.agent.name}"
 
     # ---- public state -------------------------------------------------
     def public(self, with_events: bool = False) -> dict[str, Any]:
@@ -121,6 +170,7 @@ class Session:
             "max_turns": self.max_turns,
             "max_budget_usd": self.max_budget_usd,
             "workflow_run_id": self.workflow_run_id,
+            "draft": isinstance(self.agent, DraftAgent),
         }
         if with_events:
             data["events"] = self.events
@@ -174,7 +224,7 @@ class Session:
         kwargs: dict[str, Any] = {
             "cwd": str(self.mgr.settings.project_dir),
             "can_use_tool": self._can_use_tool,
-            "allowed_tools": list(READ_ONLY_TOOLS),
+            "allowed_tools": effective_tools(self.agent.tools, load_catalog()),
             "permission_mode": "default",
             "max_turns": self.max_turns,
             "max_budget_usd": self.max_budget_usd,
@@ -183,33 +233,43 @@ class Session:
         }
         if self.agent.kind == "agent" and self.agent.body:
             kwargs["system_prompt"] = {"type": "preset", "preset": "claude_code", "append": self.agent.body}
+        model = self.effective_model()
+        if model:
+            kwargs["model"] = model
+        return ClaudeAgentOptions(**kwargs)
+
+    def effective_model(self) -> str | None:
+        """The model passed to the SDK: the configured one, else a recognised declared one, else None (SDK default)."""
         model = self.mgr.settings.model
         if not model and self.agent.model:
             declared = self.agent.model.strip()
             if declared in KNOWN_MODEL_ALIASES or declared.startswith("claude-"):
                 model = declared
-        if model:
-            kwargs["model"] = model
-        return ClaudeAgentOptions(**kwargs)
+        return model or None
 
     async def _can_use_tool(self, tool_name: str, tool_input: dict[str, Any], _ctx: Any):
         if self.policy == "readonly":
             return PermissionResultDeny(message="Esta tarea es de solo lectura; la acción fue denegada.")
         self._pending_permissions += 1
-        self.mgr.hub.claim(self.agent.name, self.id, "esperando", f"Permiso: {tool_name}")
+        if self.claims_hub:
+            self.mgr.hub.claim(self.agent.name, self.id, "esperando", f"Permiso: {tool_name}")
         self._emit({"type": "permission_requested", "tool": tool_name})
         try:
             answer = await self.mgr.inbox.ask(
                 "permission",
                 f"Permiso: {tool_name}",
-                self.agent.name,
-                {"tool": tool_name, "input": summarize_input(tool_input)},
+                self.display_name,
+                {
+                    "tool": tool_name,
+                    "input": summarize_input(tool_input),
+                    **({} if self.claims_hub else {"draft": True}),
+                },
                 session_id=self.id,
                 workflow_run_id=self.workflow_run_id,
             )
         finally:
             self._pending_permissions -= 1
-            if self._pending_permissions == 0 and self.status == "running":
+            if self.claims_hub and self._pending_permissions == 0 and self.status == "running":
                 self.mgr.hub.claim(self.agent.name, self.id, "trabajando")
         if answer.get("allow"):
             self._emit({"type": "permission_resolved", "tool": tool_name, "allow": True})
@@ -281,7 +341,8 @@ class Session:
                         break
                     self._emit({"type": "user", "text": text})
                     self._set_status("running")
-                    self.mgr.hub.claim(agent_name, self.id, "trabajando")
+                    if self.claims_hub:
+                        self.mgr.hub.claim(agent_name, self.id, "trabajando")
                     await client.query(text)
                     async for msg in client.receive_response():
                         self._handle(msg)
@@ -293,7 +354,8 @@ class Session:
                         break
                     if self.kind == "task":
                         break
-                    self.mgr.hub.release(agent_name, self.id)
+                    if self.claims_hub:
+                        self.mgr.hub.release(agent_name, self.id)
                     self._set_status("idle")
         except asyncio.CancelledError:
             final_status = "cancelled"
@@ -303,10 +365,11 @@ class Session:
             self._emit({"type": "error", "message": f"{type(exc).__name__}: {str(exc)[:300]}"})
         finally:
             self._client = None
-            self.mgr.hub.release(agent_name, self.id)
-            if final_status == "error":
-                self.mgr.hub.claim(agent_name, f"{self.id}-err", "error")
-                asyncio.get_running_loop().call_later(60, self.mgr.hub.release, agent_name, f"{self.id}-err")
+            if self.claims_hub:
+                self.mgr.hub.release(agent_name, self.id)
+                if final_status == "error":
+                    self.mgr.hub.claim(agent_name, f"{self.id}-err", "error")
+                    asyncio.get_running_loop().call_later(60, self.mgr.hub.release, agent_name, f"{self.id}-err")
             self.finished = time.time()
             self._set_status(final_status)
             self.mgr.record(self)
@@ -336,7 +399,7 @@ class SessionManager:
 
     def create(
         self,
-        agent: Resource,
+        agent: Resource | DraftAgent,
         kind: str,
         prompt: str | None = None,
         policy: str | None = None,
@@ -374,7 +437,8 @@ class SessionManager:
             {
                 "id": session.id,
                 "agent": session.agent.name,
-                "kind": session.kind,
+                # Draft (test) runs are kept apart so they never count as the agent's work.
+                "kind": "test" if isinstance(session.agent, DraftAgent) else session.kind,
                 "status": session.status,
                 "created": session.created,
                 "finished": session.finished,
@@ -387,7 +451,7 @@ class SessionManager:
 
     async def run_task(
         self,
-        agent: Resource,
+        agent: Resource | DraftAgent,
         prompt: str,
         policy: str,
         max_turns: int,

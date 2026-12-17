@@ -11,19 +11,24 @@ from pathlib import Path
 from typing import Any, Literal
 
 from fastapi import APIRouter, FastAPI, HTTPException, Request, WebSocket, WebSocketDisconnect
-from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from . import __version__
+from .agent_editor import AgentEditor
+from .appearance import overrides_for
 from .config import MAX_MESSAGE_CHARS, Settings, load_settings
-from .discovery import Resource, discover
+from .discovery import HOBBIES, Resource, discover
 from .glossary import CaptureError, Fetcher, Glossary, github_raw_fetch
 from .hub import Hub
 from .inbox import Inbox
 from .security import LocalGuard
 from .sessions import ClientFactory, SessionError, SessionManager
+from .skill_scan import SCRIPT_SUFFIXES, TOKEN_ORDER, attention_for  # noqa: F401 - SCRIPT_SUFFIXES re-exported
 from .store import Store
+from .studio_api import ExternalWatcher
+from .studio_api import register as register_studio
+from .terminal_ws import register as register_terminal
 from .workflows import WorkflowEngine, WorkflowIn
 
 STATIC_DIR = Path(__file__).parent / "static"
@@ -33,6 +38,7 @@ FEATURES = [
     {"id": "dex", "nombre": "Dex", "estado": "disponible"},
     {"id": "sala", "nombre": "Sala", "estado": "disponible"},
     {"id": "chat", "nombre": "Chat y tareas", "estado": "disponible"},
+    {"id": "consola", "nombre": "Consola de Claude", "estado": "beta"},
     {"id": "bandeja", "nombre": "Bandeja", "estado": "disponible"},
     {"id": "workflows", "nombre": "Workflows (lineales)", "estado": "beta"},
     {"id": "glosario", "nombre": "Glosario y captura", "estado": "beta"},
@@ -77,6 +83,7 @@ class AppState:
         fetcher: Fetcher,
     ) -> None:
         self.settings = settings
+        self.terminals = 0
         self.hub = Hub()
         self.inbox = Inbox(self.hub)
         self.store = Store(settings.db_path)
@@ -86,12 +93,53 @@ class AppState:
             self.store, self.hub, self.inbox, self.find_agent_by_name, self.sessions.run_task
         )
         self._cache: tuple[float, list[Resource]] | None = None
+        self.editor = AgentEditor(settings, self.resources, skill_flags=self.skill_flags)
+        self.watcher = ExternalWatcher(self)
 
     def resources(self) -> list[Resource]:
         now = time.monotonic()
         if self._cache is None or now - self._cache[0] > 2.0:
-            self._cache = (now, discover(self.settings.claude_home, self.settings.project_dir))
+            found = discover(self.settings.claude_home, self.settings.project_dir)
+            self._apply_appearance(found)
+            self._cache = (now, found)
         return self._cache[1]
+
+    def _apply_appearance(self, found: list[Resource]) -> None:
+        """Replace archetype and hobby of agents that have a stored appearance (ids never change)."""
+        stored = overrides_for(self.settings, found)  # one directory listing; never raises
+        for r in found:
+            if r.id in stored:
+                r.archetype = stored[r.id]["archetype"]
+                r.hobby = HOBBIES[r.archetype]
+
+    def skill_attention(self, name: str) -> list[str]:
+        """Tokens (scripts, hooks, tools, links, incomplete) why assigning the skill needs confirmation.
+
+        [] = nothing special (or an unknown name). Skills are matched case-insensitively by name; when
+        several scopes hold the same name the result is the UNION over all of them, so the riskier copy
+        never hides behind a safer one. A name matching no discovered skill drops the 2 s cache and
+        rescans ONCE (a just-installed skill must not slip through). Read-only, bounded (see
+        skill_scan); a failure reports ["incomplete"], never "clean".
+        """
+        try:
+            wanted = name.lower()
+
+            def matches() -> list[Resource]:
+                return [r for r in self.resources() if r.kind == "skill" and r.name.lower() == wanted]
+
+            found = matches()
+            if not found:
+                self._cache = None
+                found = matches()
+            tokens: set[str] = set()
+            for r in found:
+                tokens.update(attention_for(Path(r.path)))
+            return [t for t in TOKEN_ORDER if t in tokens]
+        except Exception:  # noqa: BLE001 - a failure must never read as "clean"
+            return ["incomplete"]
+
+    def skill_flags(self, name: str) -> bool:
+        return bool(self.skill_attention(name))
 
     def find_agent(self, resource_id: str) -> Resource:
         for r in self.resources():
@@ -120,7 +168,9 @@ def create_app(
     @asynccontextmanager
     async def lifespan(_app: FastAPI):
         state.store.mark_interrupted()
+        state.watcher.start()
         yield
+        await state.watcher.stop()
         await state.workflows.shutdown()
         await state.sessions.shutdown()
 
@@ -375,9 +425,9 @@ def create_app(
         finally:
             state.hub.unsubscribe(queue)
 
-    @app.exception_handler(Exception)
-    async def unhandled(_request: Request, exc: Exception) -> JSONResponse:
-        return JSONResponse({"detail": "Error interno del servicio local."}, status_code=500)
+    register_terminal(app, state)
+    # Also installs the app-wide catch-all 500 handler (generic body outside /api/studio).
+    register_studio(app, state)
 
     if static_dir is not None and static_dir.is_dir() and (static_dir / "index.html").is_file():
         app.mount("/", StaticFiles(directory=static_dir, html=True), name="ui")

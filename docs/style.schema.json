@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agent-dex-style-v1",
+  "title": "Agent Dex style package manifest (style.json), format 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "id", "name", "author", "description", "license", "characters"],
+  "properties": {
+    "format": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,39}$" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "author": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "description": { "type": "string", "maxLength": 300 },
+    "license": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "accent": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+    "cover": { "$ref": "#/$defs/path" },
+    "free_time": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "label", "file", "frame"],
+        "properties": {
+          "id": { "$ref": "#/$defs/slug" },
+          "label": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "file": { "$ref": "#/$defs/animpath" },
+          "frames": { "type": "integer", "minimum": 1, "maximum": 60 },
+          "fps": { "type": "integer", "minimum": 1, "maximum": 24, "default": 8 },
+          "frame": { "$ref": "#/$defs/frame" }
+        }
+      }
+    },
+    "characters": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 40,
+      "items": { "$ref": "#/$defs/character" }
+    }
+  },
+  "$defs": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,39}$" },
+    "path": {
+      "type": "string",
+      "maxLength": 120,
+      "pattern": "^[a-z0-9][a-z0-9._-]*(/[a-z0-9][a-z0-9._-]*)*\\.(png|webp)$"
+    },
+    "animpath": {
+      "type": "string",
+      "maxLength": 120,
+      "pattern": "^[a-z0-9][a-z0-9._-]*(/[a-z0-9][a-z0-9._-]*)*\\.(png|webp|gif)$"
+    },
+    "frame": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["w", "h"],
+      "properties": {
+        "w": { "type": "integer", "minimum": 64, "maximum": 512 },
+        "h": { "type": "integer", "minimum": 64, "maximum": 512 }
+      }
+    },
+    "state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file"],
+      "properties": {
+        "file": { "$ref": "#/$defs/animpath" },
+        "frames": { "type": "integer", "minimum": 1, "maximum": 60 },
+        "fps": { "type": "integer", "minimum": 1, "maximum": 24, "default": 8 },
+        "loop": { "type": "boolean", "default": true }
+      }
+    },
+    "character": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "alt", "frame", "portrait", "icon"],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "alt": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "archetype": { "$ref": "#/$defs/slug" },
+        "frame": { "$ref": "#/$defs/frame" },
+        "portrait": { "$ref": "#/$defs/path" },
+        "icon": { "$ref": "#/$defs/path" },
+        "states": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "working": { "$ref": "#/$defs/state" },
+            "training": { "$ref": "#/$defs/state" },
+            "resting": { "$ref": "#/$defs/state" },
+            "free": { "$ref": "#/$defs/state" },
+            "waiting": { "$ref": "#/$defs/state" },
+            "error": { "$ref": "#/$defs/state" }
+          }
+        }
+      }
+    }
+  }
+}

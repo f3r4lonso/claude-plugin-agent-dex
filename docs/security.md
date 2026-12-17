@@ -27,3 +27,10 @@ Heredado del prototipo: solo loopback (`127.0.0.1`), códigos de emparejamiento 
 - Nuevas dependencias: revisar licencia, scripts de instalación y avisos antes; instalar con `--ignore-scripts`.
 - Nada de red saliente salvo a GitHub para el glosario y capturas, y siempre visible para el usuario.
 - Reporte de vulnerabilidades: abrir un aviso privado de seguridad en GitHub (a configurar al publicar).
+
+## Paquetes de estilo y personalidades importadas (añadido el 2026-11-02, en diseño)
+
+- Un paquete de estilo es **dato**: solo JSON e imágenes de píxeles (PNG, WebP y GIF; las animaciones solo en estados y tiempo libre); sin SVG, vídeo, scripts ni ejecutables. Se recorre la estructura de GIF y de animaciones con topes (60 cuadros, 10 s, 8 millones de píxeles totales); los píxeles los decodifica el navegador. Se valida por tipo real, tamaño, número de archivos, rutas seguras y zip bombs; se eliminan los metadatos de imagen; nada se ejecuta nunca.
+- Instalar exige vista previa, mostrar autor y licencia, casilla de derechos y confirmación. Desde GitHub, con commit fijado. Nunca sobrescribe un estilo existente.
+- Las imágenes se sirven desde `127.0.0.1`; la CSP no permite cargar recursos de otros dominios.
+- Una personalidad importada es dato hasta que la persona la guarda. El bloque `agent-dex:personality` solo lo escribe el origen `studio`; no puede tocar el frontmatter (permisos, herramientas) y se rechazan voces con frases de ampliar poder.

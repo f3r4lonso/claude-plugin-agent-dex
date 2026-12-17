@@ -59,13 +59,15 @@ class Store:
             ),
         )
 
-    def list_runs(self, limit: int = 100) -> list[dict[str, Any]]:
-        return [dict(r) for r in self._exec("SELECT * FROM runs ORDER BY created DESC LIMIT ?", (limit,))]
+    def list_runs(self, limit: int = 100, include_tests: bool = False) -> list[dict[str, Any]]:
+        where = "" if include_tests else "WHERE kind != 'test' "
+        sql = f"SELECT * FROM runs {where}ORDER BY created DESC LIMIT ?"
+        return [dict(r) for r in self._exec(sql, (limit,))]
 
     def stats_for(self, agent: str) -> dict[str, Any]:
         rows = self._exec(
             "SELECT status, COUNT(*) n, COALESCE(SUM(cost_usd),0) cost, MAX(created) last"
-            " FROM runs WHERE lower(agent)=lower(?) GROUP BY status",
+            " FROM runs WHERE lower(agent)=lower(?) AND kind != 'test' GROUP BY status",
             (agent,),
         )
         total = sum(r["n"] for r in rows)

@@ -64,7 +64,8 @@ Cada agente muestra una animación según lo que hace:
 
 - Cada animación es una **hoja de sprites** (secuencia de cuadros) por estado.
 - Si un agente no tiene animación propia, usa la de su arquetipo por defecto incluida en el plugin.
-- La personalidad (campo de la ficha) elige qué hace en tiempo libre.
+- La personalidad (opcional; ver F16) elige qué hace en tiempo libre. Sin personalidad usa la actividad por defecto del estilo.
+- Las animaciones salen del **estilo** elegido (F16): el Clásico incluido o uno creado por cualquier persona.
 - Respeta "reducir movimiento" del sistema: muestra un cuadro fijo.
 
 **CA:** el estado en pantalla coincide con el estado real en menos de 2 s; con "reducir movimiento" no hay animación.
@@ -194,6 +195,7 @@ Resumen aquí; diseño completo en `gym.md`.
 - Genera primero el personaje base; las animaciones usan esa imagen como referencia para mantener coherencia.
 - Procesado local: recorte de cuadros, fondo transparente, vista previa de la animación y ajuste de velocidad.
 - Puedes **subir tu propia imagen** o usar el arquetipo incluido en lugar de generar.
+- Generar con la app es **una vía más**: un estilo también se puede hacer a mano o con cualquier otro cliente o generador y se importa como paquete (F16).
 - Tus claves se guardan en el almacén seguro del sistema y **solo se envían al proveedor elegido**; el proyecto no usa ni ve las claves de nadie.
 
 **CA:** sin clave configurada, todo lo demás funciona con arquetipos; ninguna generación se lanza sin mostrar coste y confirmar.
@@ -237,3 +239,13 @@ Cuentas y sincronización en la nube · reentrenar modelos · mercado de pago ·
 | Ronda | Una iteración del Gimnasio |
 | Bandeja | Lista de acciones humanas pendientes |
 | Traspaso | Entrega de resultados entre nodos de un workflow |
+
+### F16. Personalidades opcionales y estilos libres
+
+**Personalidad (opcional).** Cada agente puede tener una personalidad: rasgos de tono, una voz en texto libre, detalles y una actividad de tiempo libre. Por defecto no tiene ninguna. Es solo estilo: nunca cambia permisos, herramientas, reglas, límites ni el formato de salida. Se guarda como bloque gestionado visible en el archivo del agente, con diff y versión, y se quita con un clic.
+
+**Estilos libres.** La apariencia de los agentes y sus animaciones no está fijada por la app. Cualquier persona puede diseñar su estilo con el programa o cliente que quiera y distribuirlo como paquete (`style.json` más imágenes de píxeles). La app valida, muestra vista previa y pide confirmación antes de instalarlo; nada se ejecuta. Se puede aplicar a toda la colección, a un agente o a un personaje. Incluye el estilo Clásico y un kit de diseño con prompt kit neutral.
+
+**CA:** un agente sin personalidad se comporta igual que antes; una personalidad nunca modifica el frontmatter; un paquete inválido no se instala y explica qué falla; sin estilo propio, todo funciona con el Clásico.
+
+Detalle: [`personalidad-y-estilos-diseno.md`](personalidad-y-estilos-diseno.md). En diseño: no se afirma en README ni UI hasta que exista.

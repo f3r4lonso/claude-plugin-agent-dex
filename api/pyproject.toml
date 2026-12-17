@@ -23,6 +23,7 @@ dependencies = [
   "websockets>=13",
   "pyyaml>=6,<7",
   "claude-agent-sdk>=0.2.174,<0.3",
+  "pywinpty>=3,<4; sys_platform == 'win32'",
 ]
 
 [project.optional-dependencies]

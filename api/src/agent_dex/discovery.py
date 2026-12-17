@@ -43,6 +43,10 @@ class Resource:
     hobby: str = ""
 
     def public(self, with_body: bool = False) -> dict:
+        # Local import: agent_editor imports this module at load time.
+        from agent_dex.agent_editor.paths import is_editable, scope_of
+
+        editable, reason = is_editable(self)
         data = {
             "id": self.id,
             "kind": self.kind,
@@ -58,6 +62,9 @@ class Resource:
             "archetype": self.archetype,
             "hobby": self.hobby,
             "clients": ["claude"],
+            "scope": scope_of(self),
+            "editable": editable,
+            "read_only_reason": reason,
         }
         if with_body:
             data["body"] = self.body
@@ -81,6 +88,7 @@ def parse_markdown(path: Path) -> tuple[dict, str, str | None]:
         text = path.read_text(encoding="utf-8", errors="replace")
     except OSError as exc:
         return {}, "", f"no se pudo leer: {exc.strerror}"
+    text = text.removeprefix("﻿")  # tolerate a UTF-8 BOM (parsing only; disk untouched)
     match = re.match(r"^---\s*\r?\n(.*?)\r?\n---\s*\r?\n?(.*)$", text, re.DOTALL)
     if not match:
         return {}, text, None

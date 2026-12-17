@@ -1,10 +1,12 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { api, errorMessage } from "../api";
 import { seedSessionEvents, useLive } from "../live";
 import { ago, Empty, ErrorBox, money, Pill, Skeleton, Sprite, sourceLabel, StateBadge, useNow, visibleState } from "../ui";
 import { STATE_LABEL, type AgentState } from "../sprite";
-import type { Resource, RunRow, SessionEvent, SessionInfo } from "../types";
-import { Permission } from "./Bandeja";
+import type { Resource, RunRow, SessionInfo } from "../types";
+import { ChatPanel, Transcript } from "../ChatPanel";
+import { studioHref } from "./Estudio/estudioView";
+import { MSG } from "./Estudio/mensajes";
 
 const PREVIEW_STATES: AgentState[] = ["trabajando", "entrenando", "descansando", "libre", "esperando", "error"];
 type Tab = "resumen" | "chat" | "tarea" | "historial";
@@ -47,6 +49,11 @@ export function ResourceView({ id }: { id: string }) {
             {r.model && <> · modelo {r.model}</>}
           </p>
           {isAgent && <StateBadge state={real} />}
+          {isAgent && (
+            <p>
+              <a className="btn" href={studioHref(r.id)}>{MSG.editInStudio}</a>
+            </p>
+          )}
           {isAgent && (
             <fieldset className="state-picker">
               <legend className="small muted">Previsualizar animación</legend>
@@ -124,102 +131,25 @@ function Summary({ r }: { r: Resource }) {
   );
 }
 
-// ---------------------------------------------------------------- transcript
-
-export function Transcript({ sessionId, events }: { sessionId: string; events: SessionEvent[] }) {
-  const delta = useLive((s) => s.deltas[sessionId]);
-  const inbox = useLive((s) => s.inbox);
-  const now = useNow(30_000);
-  const end = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    end.current?.scrollIntoView({ block: "end" });
-  }, [events.length, delta]);
-  const pending = inbox.filter((i) => i.session_id === sessionId);
-  return (
-    <div className="transcript" role="log" aria-live="polite" aria-label="Conversación">
-      {events.map((e, i) => {
-        switch (e.type) {
-          case "user":
-            return <div key={i} className="msg msg-user">{e.text}</div>;
-          case "assistant":
-            return <div key={i} className="msg msg-agent">{e.text}</div>;
-          case "tool":
-            return (
-              <details key={i} className="tool">
-                <summary>Usó la herramienta {e.name}</summary>
-                <pre className="code">{JSON.stringify(e.input, null, 2)}</pre>
-              </details>
-            );
-          case "permission_resolved":
-            return <div key={i} className="note">{e.allow ? "Permitiste" : "Denegaste"} «{e.tool}».</div>;
-          case "result":
-            return (
-              <div key={i} className={`note${e.limit || e.is_error ? " note-warn" : ""}`}>
-                {e.limit ?? (e.is_error ? "El turno terminó con un error." : "Turno completado.")} · {money(e.cost_usd)} · {e.turns} turnos
-              </div>
-            );
-          case "error":
-            return <ErrorBox key={i} message={e.message ?? "Error"} />;
-          default:
-            return null;
-        }
-      })}
-      {delta && <div className="msg msg-agent msg-live">{delta}</div>}
-      {pending.map((p) => (
-        <div key={p.id} className="panel pending">
-          <Permission item={p} now={now} />
-        </div>
-      ))}
-      <div ref={end} />
-    </div>
-  );
-}
-
 // ---------------------------------------------------------------------- chat
 
 const lastChat = new Map<string, string>();
 
 function Chat({ r }: { r: Resource }) {
   const [sid, setSid] = useState<string | null>(lastChat.get(r.id) ?? null);
-  const [text, setText] = useState("");
-  const [error, setError] = useState<string | null>(null);
-  const events = useLive((s) => (sid ? s.events[sid] : undefined)) ?? [];
-  const info = useLive((s) => (sid ? s.sessions[sid] : undefined));
 
-  useEffect(() => {
-    if (!sid) return;
-    api<SessionInfo>(`/api/sessions/${sid}`)
-      .then((s) => seedSessionEvents(sid, s.events ?? [], s))
-      .catch(() => {
-        lastChat.delete(r.id);
-        setSid(null);
-      });
-  }, [sid, r.id]);
-
-  const ended = info && ["done", "limit", "error", "cancelled"].includes(info.status);
-  const busy = info?.status === "running";
-
-  const send = async () => {
-    const message = text.trim();
-    if (!message) return;
-    setError(null);
-    try {
-      let id = sid;
-      if (!id || ended) {
-        const created = await api<SessionInfo>("/api/sessions", { method: "POST", body: { agent_id: r.id, kind: "chat" } });
-        id = created.id;
-        lastChat.set(r.id, id);
-        seedSessionEvents(id, [], created);
-        setSid(id);
-      }
-      await api(`/api/sessions/${id}/message`, { method: "POST", body: { text: message } });
-      setText("");
-    } catch (e) {
-      setError(errorMessage(e));
+  const send = async (message: string, ctx: { sid: string | null; ended: boolean }) => {
+    let id = ctx.sid;
+    if (!id || ctx.ended) {
+      const created = await api<SessionInfo>("/api/sessions", { method: "POST", body: { agent_id: r.id, kind: "chat" } });
+      id = created.id;
+      lastChat.set(r.id, id);
+      seedSessionEvents(id, [], created);
+      setSid(id);
     }
+    await api(`/api/sessions/${id}/message`, { method: "POST", body: { text: message } });
   };
 
-  const stop = () => sid && api(`/api/sessions/${sid}/interrupt`, { method: "POST" }).catch((e) => setError(errorMessage(e)));
   const finish = () => {
     if (!sid) return;
     api(`/api/sessions/${sid}/close`, { method: "POST" }).catch(() => undefined);
@@ -228,60 +158,21 @@ function Chat({ r }: { r: Resource }) {
   };
 
   return (
-    <div className="chat">
-      <p className="muted small">
-        Modo interactivo: el agente te pedirá permiso para editar archivos o ejecutar comandos. Usa tu sesión de Claude Code.
-      </p>
-      {sid ? (
-        <Transcript sessionId={sid} events={events} />
-      ) : (
-        <Empty title={`Habla con ${r.name}`}>Escribe tu primer mensaje abajo.</Empty>
-      )}
-      {error && <ErrorBox message={error} />}
-      {info && (
-        <p className="small muted">
-          Estado: {info.status} · {money(info.cost_usd)} de {money(info.max_budget_usd)} · máx. {info.max_turns} turnos
+    <ChatPanel
+      sid={sid}
+      intro={
+        <p className="muted small">
+          Modo interactivo: el agente te pedirá permiso para editar archivos o ejecutar comandos. Usa tu sesión de Claude Code.
         </p>
-      )}
-      <form
-        className="composer"
-        onSubmit={(e) => {
-          e.preventDefault();
-          void send();
-        }}
-      >
-        <label className="field grow">
-          <span className="sr-only">Mensaje</span>
-          <textarea
-            rows={2}
-            value={text}
-            placeholder="Escribe un mensaje…"
-            onChange={(e) => setText(e.target.value)}
-            onKeyDown={(e) => {
-              if (e.key === "Enter" && !e.shiftKey) {
-                e.preventDefault();
-                void send();
-              }
-            }}
-          />
-        </label>
-        <div className="composer-actions">
-          <button className="btn btn-primary" type="submit" disabled={busy || !text.trim()}>
-            Enviar
-          </button>
-          {busy && (
-            <button className="btn" type="button" onClick={stop}>
-              Detener
-            </button>
-          )}
-          {sid && (
-            <button className="btn" type="button" onClick={finish}>
-              Terminar chat
-            </button>
-          )}
-        </div>
-      </form>
-    </div>
+      }
+      empty={{ title: `Habla con ${r.name}`, hint: "Escribe tu primer mensaje abajo." }}
+      onSend={send}
+      onMissing={() => {
+        lastChat.delete(r.id);
+        setSid(null);
+      }}
+      onFinish={finish}
+    />
   );
 }
 

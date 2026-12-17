@@ -1,0 +1,5333 @@
+[
+ {
+  "body": "",
+  "sections": [],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "   \n\n  ",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "   \n\n  "
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "Just a preamble.\nMore text.\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "Just a preamble.\nMore text.\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "Intro\n## Rol\na\n## Reglas\nb\n## Formato de salida\nc\n## L\u00edmites\nd\n## Funciones\ne\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "Intro\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\na\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\nb\n"
+   },
+   {
+    "title": "Formato de salida",
+    "canonical": "formato",
+    "text": "## Formato de salida\nc\n"
+   },
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\nd\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\ne\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Role\na\n## Rules\nb\n## Output format\nc\n## Limits\nd\n## Capabilities\ne\n",
+  "sections": [
+   {
+    "title": "Role",
+    "canonical": "rol",
+    "text": "## Role\na\n"
+   },
+   {
+    "title": "Rules",
+    "canonical": "reglas",
+    "text": "## Rules\nb\n"
+   },
+   {
+    "title": "Output format",
+    "canonical": "formato",
+    "text": "## Output format\nc\n"
+   },
+   {
+    "title": "Limits",
+    "canonical": "limites",
+    "text": "## Limits\nd\n"
+   },
+   {
+    "title": "Capabilities",
+    "canonical": "funciones",
+    "text": "## Capabilities\ne\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\na\n## Notas\nx\n## Reglas\nb\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\na\n"
+   },
+   {
+    "title": "Notas",
+    "canonical": null,
+    "text": "## Notas\nx\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\nb\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\n```\n## Reglas\n```\ntext\n## Reglas\nb\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n```\n## Reglas\n```\ntext\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\nb\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~\n## Rol\n~~~\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~\n## Rol\n~~~\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\r\na\r\n## Reglas\r\nb\r\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\r\na\r\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\nb\r\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\na\r\n## Reglas\nb",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\na\r\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\nb"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "no newline at end",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "no newline at end"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "##Rol\n ## Rol\n### Rol\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "##Rol\n ## Rol\n### Rol\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "a\rb\r## Rol\rx\r",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\rb\r## Rol\rx\r"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "\r",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\r"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\r",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\r"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rolx\r",
+  "sections": [
+   {
+    "title": "Rolx",
+    "canonical": null,
+    "text": "## Rolx\r"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\na\n## Rol\nb\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\na\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\nb\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## ROL\n## rOlE\n## RULES\n## OUTPUT   FORMAT\n## CAPABILITIES\n",
+  "sections": [
+   {
+    "title": "ROL",
+    "canonical": "rol",
+    "text": "## ROL\n"
+   },
+   {
+    "title": "rOlE",
+    "canonical": "rol",
+    "text": "## rOlE\n"
+   },
+   {
+    "title": "RULES",
+    "canonical": "reglas",
+    "text": "## RULES\n"
+   },
+   {
+    "title": "OUTPUT   FORMAT",
+    "canonical": "formato",
+    "text": "## OUTPUT   FORMAT\n"
+   },
+   {
+    "title": "CAPABILITIES",
+    "canonical": "funciones",
+    "text": "## CAPABILITIES\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## L\u00edmites\nx\n## Limites\ny\n## LIMITES\nz\n",
+  "sections": [
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\nx\n"
+   },
+   {
+    "title": "Limites",
+    "canonical": "limites",
+    "text": "## Limites\ny\n"
+   },
+   {
+    "title": "LIMITES",
+    "canonical": "limites",
+    "text": "## LIMITES\nz\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Li\u0301mites\nx\n",
+  "sections": [
+   {
+    "title": "Li\u0301mites",
+    "canonical": "limites",
+    "text": "## Li\u0301mites\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Formato  de\tsalida\nx\n",
+  "sections": [
+   {
+    "title": "Formato  de\tsalida",
+    "canonical": "formato",
+    "text": "## Formato  de\tsalida\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \t Rol \t\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## \t Rol \t\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "##  Rol\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "##  Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \n",
+  "sections": [
+   {
+    "title": "",
+    "canonical": null,
+    "text": "## \n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## ",
+  "sections": [
+   {
+    "title": "",
+    "canonical": null,
+    "text": "## "
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "##\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "##\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u001cRol\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## \u001cRol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\u001c\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\u001c\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u001c\nx\n",
+  "sections": [
+   {
+    "title": "",
+    "canonical": null,
+    "text": "## \u001c\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Formato\u001cde salida\nx\n",
+  "sections": [
+   {
+    "title": "Formato\u001cde salida",
+    "canonical": "formato",
+    "text": "## Formato\u001cde salida\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Reglas\n```\n## Rol\n```\u001c\n## Funciones\nz\n",
+  "sections": [
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n```\n## Rol\n```\u001c\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\nz\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\u001c\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\u001c\n## Rol\n```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n```\n\u001c\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n```\n\u001c\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u001c\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u001c\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u001cx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u001cx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n\u001c\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n\u001c\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "\u001c\n## Rol\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\u001c\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u001fRol\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## \u001fRol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\u001f\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\u001f\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u001f\nx\n",
+  "sections": [
+   {
+    "title": "",
+    "canonical": null,
+    "text": "## \u001f\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Formato\u001fde salida\nx\n",
+  "sections": [
+   {
+    "title": "Formato\u001fde salida",
+    "canonical": "formato",
+    "text": "## Formato\u001fde salida\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Reglas\n```\n## Rol\n```\u001f\n## Funciones\nz\n",
+  "sections": [
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n```\n## Rol\n```\u001f\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\nz\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\u001f\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\u001f\n## Rol\n```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n```\n\u001f\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n```\n\u001f\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u001f\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u001f\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u001fx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u001fx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n\u001f\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n\u001f\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "\u001f\n## Rol\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\u001f\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u0085Rol\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## \u0085Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\u0085\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\u0085\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u0085\nx\n",
+  "sections": [
+   {
+    "title": "",
+    "canonical": null,
+    "text": "## \u0085\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Formato\u0085de salida\nx\n",
+  "sections": [
+   {
+    "title": "Formato\u0085de salida",
+    "canonical": "formato",
+    "text": "## Formato\u0085de salida\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Reglas\n```\n## Rol\n```\u0085\n## Funciones\nz\n",
+  "sections": [
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n```\n## Rol\n```\u0085\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\nz\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\u0085\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\u0085\n## Rol\n```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n```\n\u0085\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n```\n\u0085\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u0085\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u0085\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u0085x\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u0085x\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n\u0085\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n\u0085\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "\u0085\n## Rol\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\u0085\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u00a0Rol\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## \u00a0Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\u00a0\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\u00a0\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u00a0\nx\n",
+  "sections": [
+   {
+    "title": "",
+    "canonical": null,
+    "text": "## \u00a0\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Formato\u00a0de salida\nx\n",
+  "sections": [
+   {
+    "title": "Formato\u00a0de salida",
+    "canonical": "formato",
+    "text": "## Formato\u00a0de salida\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Reglas\n```\n## Rol\n```\u00a0\n## Funciones\nz\n",
+  "sections": [
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n```\n## Rol\n```\u00a0\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\nz\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\u00a0\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\u00a0\n## Rol\n```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n```\n\u00a0\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n```\n\u00a0\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u00a0\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u00a0\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u00a0x\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u00a0x\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n\u00a0\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n\u00a0\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "\u00a0\n## Rol\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\u00a0\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u1680Rol\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## \u1680Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\u1680\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\u1680\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u1680\nx\n",
+  "sections": [
+   {
+    "title": "",
+    "canonical": null,
+    "text": "## \u1680\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Formato\u1680de salida\nx\n",
+  "sections": [
+   {
+    "title": "Formato\u1680de salida",
+    "canonical": "formato",
+    "text": "## Formato\u1680de salida\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Reglas\n```\n## Rol\n```\u1680\n## Funciones\nz\n",
+  "sections": [
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n```\n## Rol\n```\u1680\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\nz\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\u1680\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\u1680\n## Rol\n```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n```\n\u1680\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n```\n\u1680\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u1680\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u1680\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u1680x\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u1680x\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n\u1680\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n\u1680\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "\u1680\n## Rol\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\u1680\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u2003Rol\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## \u2003Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\u2003\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\u2003\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u2003\nx\n",
+  "sections": [
+   {
+    "title": "",
+    "canonical": null,
+    "text": "## \u2003\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Formato\u2003de salida\nx\n",
+  "sections": [
+   {
+    "title": "Formato\u2003de salida",
+    "canonical": "formato",
+    "text": "## Formato\u2003de salida\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Reglas\n```\n## Rol\n```\u2003\n## Funciones\nz\n",
+  "sections": [
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n```\n## Rol\n```\u2003\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\nz\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\u2003\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\u2003\n## Rol\n```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n```\n\u2003\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n```\n\u2003\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u2003\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u2003\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u2003x\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u2003x\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n\u2003\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n\u2003\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "\u2003\n## Rol\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\u2003\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u2028Rol\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## \u2028Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\u2028\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\u2028\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u2028\nx\n",
+  "sections": [
+   {
+    "title": "",
+    "canonical": null,
+    "text": "## \u2028\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Formato\u2028de salida\nx\n",
+  "sections": [
+   {
+    "title": "Formato\u2028de salida",
+    "canonical": "formato",
+    "text": "## Formato\u2028de salida\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Reglas\n```\n## Rol\n```\u2028\n## Funciones\nz\n",
+  "sections": [
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n```\n## Rol\n```\u2028\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\nz\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\u2028\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\u2028\n## Rol\n```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n```\n\u2028\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n```\n\u2028\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u2028\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u2028\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u2028x\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u2028x\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n\u2028\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n\u2028\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "\u2028\n## Rol\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\u2028\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u2029Rol\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## \u2029Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\u2029\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\u2029\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u2029\nx\n",
+  "sections": [
+   {
+    "title": "",
+    "canonical": null,
+    "text": "## \u2029\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Formato\u2029de salida\nx\n",
+  "sections": [
+   {
+    "title": "Formato\u2029de salida",
+    "canonical": "formato",
+    "text": "## Formato\u2029de salida\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Reglas\n```\n## Rol\n```\u2029\n## Funciones\nz\n",
+  "sections": [
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n```\n## Rol\n```\u2029\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\nz\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\u2029\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\u2029\n## Rol\n```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n```\n\u2029\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n```\n\u2029\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u2029\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u2029\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u2029x\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u2029x\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n\u2029\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n\u2029\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "\u2029\n## Rol\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\u2029\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u3000Rol\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## \u3000Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\u3000\nx\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\u3000\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u3000\nx\n",
+  "sections": [
+   {
+    "title": "",
+    "canonical": null,
+    "text": "## \u3000\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Formato\u3000de salida\nx\n",
+  "sections": [
+   {
+    "title": "Formato\u3000de salida",
+    "canonical": "formato",
+    "text": "## Formato\u3000de salida\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Reglas\n```\n## Rol\n```\u3000\n## Funciones\nz\n",
+  "sections": [
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n```\n## Rol\n```\u3000\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\nz\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\u3000\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\u3000\n## Rol\n```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n```\n\u3000\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n```\n\u3000\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u3000\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u3000\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u3000x\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u3000x\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n\u3000\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n\u3000\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "\u3000\n## Rol\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\u3000\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \ufeffRol\nx\n",
+  "sections": [
+   {
+    "title": "\ufeffRol",
+    "canonical": null,
+    "text": "## \ufeffRol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\ufeff\nx\n",
+  "sections": [
+   {
+    "title": "Rol\ufeff",
+    "canonical": null,
+    "text": "## Rol\ufeff\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \ufeff\nx\n",
+  "sections": [
+   {
+    "title": "\ufeff",
+    "canonical": null,
+    "text": "## \ufeff\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Formato\ufeffde salida\nx\n",
+  "sections": [
+   {
+    "title": "Formato\ufeffde salida",
+    "canonical": null,
+    "text": "## Formato\ufeffde salida\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Reglas\n```\n## Rol\n```\ufeff\n## Funciones\nz\n",
+  "sections": [
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n```\n## Rol\n```\ufeff\n## Funciones\nz\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\ufeff\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\ufeff\n## Rol\n```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n```\n\ufeff\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n```\n\ufeff\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\ufeff\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\ufeff\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\ufeffx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\ufeffx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n\ufeff\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n\ufeff\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "\ufeff\n## Rol\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\ufeff\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u200bRol\nx\n",
+  "sections": [
+   {
+    "title": "\u200bRol",
+    "canonical": null,
+    "text": "## \u200bRol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\u200b\nx\n",
+  "sections": [
+   {
+    "title": "Rol\u200b",
+    "canonical": null,
+    "text": "## Rol\u200b\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## \u200b\nx\n",
+  "sections": [
+   {
+    "title": "\u200b",
+    "canonical": null,
+    "text": "## \u200b\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Formato\u200bde salida\nx\n",
+  "sections": [
+   {
+    "title": "Formato\u200bde salida",
+    "canonical": null,
+    "text": "## Formato\u200bde salida\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Reglas\n```\n## Rol\n```\u200b\n## Funciones\nz\n",
+  "sections": [
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n```\n## Rol\n```\u200b\n## Funciones\nz\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\u200b\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\u200b\n## Rol\n```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n```\n\u200b\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n```\n\u200b\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u200b\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u200b\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u200bx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n\u200bx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "a\n\u200b\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n\u200b\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- x\n"
+  }
+ },
+ {
+  "body": "\u200b\n## Rol\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\u200b\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n```\n## Reglas\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n``\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n``\n## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n````\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n````\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n``` \n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n``` \n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n``` x\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n``` x\n## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```js\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```js\n## Rol\n```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "``` a`b\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "``` a`b\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n```\n## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "  ```\n## Rol\n  ```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "  ```\n## Rol\n  ```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "   ```\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "   ```\n## Rol\n```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "    ```\n## Rol\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "    ```\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n## Rol\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Rol\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "x\n```\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n```\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "x\n```\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n```\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "x\n```\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "x\n```\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n<!-- agent-dex:lessons:end -->\n```\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- a\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n<!-- agent-dex:lessons:end -->\n```\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- a\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- a\n"
+  }
+ },
+ {
+  "body": "````\n## Rol\n````\n## Reglas\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "````\n## Rol\n````\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "````\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "````\n## Rol\n```\n## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "````\n## Rol\n`````\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "````\n## Rol\n`````\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "````\n## Rol\n```` \n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "````\n## Rol\n```` \n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "````\n## Rol\n```` x\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "````\n## Rol\n```` x\n## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "````js\n## Rol\n````\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "````js\n## Rol\n````\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```` a`b\n## Rol\n````\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```` a`b\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n````\n## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "  ````\n## Rol\n  ````\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "  ````\n## Rol\n  ````\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "   ````\n## Rol\n````\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "   ````\n## Rol\n````\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "    ````\n## Rol\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "    ````\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "````\n## Rol\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "````\n## Rol\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "x\n````\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n````\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "x\n````\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n````\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "x\n````\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "x\n````\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "````\n<!-- agent-dex:lessons:end -->\n````\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- a\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "````\n<!-- agent-dex:lessons:end -->\n````\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- a\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- a\n"
+  }
+ },
+ {
+  "body": "`````\n## Rol\n`````\n## Reglas\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "`````\n## Rol\n`````\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "`````\n## Rol\n````\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "`````\n## Rol\n````\n## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "`````\n## Rol\n``````\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "`````\n## Rol\n``````\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "`````\n## Rol\n````` \n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "`````\n## Rol\n````` \n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "`````\n## Rol\n````` x\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "`````\n## Rol\n````` x\n## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "`````js\n## Rol\n`````\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "`````js\n## Rol\n`````\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "````` a`b\n## Rol\n`````\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "````` a`b\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n`````\n## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "  `````\n## Rol\n  `````\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "  `````\n## Rol\n  `````\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "   `````\n## Rol\n`````\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "   `````\n## Rol\n`````\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "    `````\n## Rol\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "    `````\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "`````\n## Rol\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "`````\n## Rol\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "x\n`````\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n`````\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "x\n`````\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n`````\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "x\n`````\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "x\n`````\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "`````\n<!-- agent-dex:lessons:end -->\n`````\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- a\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "`````\n<!-- agent-dex:lessons:end -->\n`````\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- a\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- a\n"
+  }
+ },
+ {
+  "body": "~~~\n## Rol\n~~~\n## Reglas\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~\n## Rol\n~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~\n## Rol\n~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~\n## Rol\n~~\n## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~\n## Rol\n~~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~\n## Rol\n~~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~\n## Rol\n~~~ \n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~\n## Rol\n~~~ \n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~\n## Rol\n~~~ x\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~\n## Rol\n~~~ x\n## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~js\n## Rol\n~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~js\n## Rol\n~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~ a`b\n## Rol\n~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~ a`b\n## Rol\n~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "  ~~~\n## Rol\n  ~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "  ~~~\n## Rol\n  ~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "   ~~~\n## Rol\n~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "   ~~~\n## Rol\n~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "    ~~~\n## Rol\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "    ~~~\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~\n## Rol\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~\n## Rol\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "x\n~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n~~~\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "x\n~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n~~~\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "x\n~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "x\n~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~\n<!-- agent-dex:lessons:end -->\n~~~\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- a\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~\n<!-- agent-dex:lessons:end -->\n~~~\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- a\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- a\n"
+  }
+ },
+ {
+  "body": "~~~~\n## Rol\n~~~~\n## Reglas\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~\n## Rol\n~~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~\n## Rol\n~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~\n## Rol\n~~~\n## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~\n## Rol\n~~~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~\n## Rol\n~~~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~\n## Rol\n~~~~ \n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~\n## Rol\n~~~~ \n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~\n## Rol\n~~~~ x\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~\n## Rol\n~~~~ x\n## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~js\n## Rol\n~~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~js\n## Rol\n~~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~ a`b\n## Rol\n~~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~ a`b\n## Rol\n~~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "  ~~~~\n## Rol\n  ~~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "  ~~~~\n## Rol\n  ~~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "   ~~~~\n## Rol\n~~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "   ~~~~\n## Rol\n~~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "    ~~~~\n## Rol\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "    ~~~~\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~\n## Rol\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~\n## Rol\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "x\n~~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n~~~~\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "x\n~~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n~~~~\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "x\n~~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "x\n~~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~\n<!-- agent-dex:lessons:end -->\n~~~~\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- a\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~\n<!-- agent-dex:lessons:end -->\n~~~~\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- a\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- a\n"
+  }
+ },
+ {
+  "body": "~~~~~\n## Rol\n~~~~~\n## Reglas\nx\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~~\n## Rol\n~~~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\nx\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~~\n## Rol\n~~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~~\n## Rol\n~~~~\n## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~~\n## Rol\n~~~~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~~\n## Rol\n~~~~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~~\n## Rol\n~~~~~ \n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~~\n## Rol\n~~~~~ \n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~~\n## Rol\n~~~~~ x\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~~\n## Rol\n~~~~~ x\n## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~~js\n## Rol\n~~~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~~js\n## Rol\n~~~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~~ a`b\n## Rol\n~~~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~~ a`b\n## Rol\n~~~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "  ~~~~~\n## Rol\n  ~~~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "  ~~~~~\n## Rol\n  ~~~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "   ~~~~~\n## Rol\n~~~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "   ~~~~~\n## Rol\n~~~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "    ~~~~~\n## Rol\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "    ~~~~~\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~~\n## Rol\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~~\n## Rol\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "x\n~~~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n~~~~~\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "x\n~~~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n~~~~~\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "x\n~~~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "x\n~~~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~~~\n<!-- agent-dex:lessons:end -->\n~~~~~\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- a\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~~~\n<!-- agent-dex:lessons:end -->\n~~~~~\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- a\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- a\n"
+  }
+ },
+ {
+  "body": "~~~\n```\n## Rol\n```\n~~~\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~\n```\n## Rol\n```\n~~~\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n~~~\n## Rol\n```\n## Reglas\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n~~~\n## Rol\n```\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "````\n```\n## Rol\n````\n## Reglas\nx",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "````\n```\n## Rol\n````\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\nx"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\na\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- one\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\na\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- one\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- one\n"
+  }
+ },
+ {
+  "body": "## Rol\na\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- one\n<!-- agent-dex:lessons:end -->",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\na\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- one\n<!-- agent-dex:lessons:end -->"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- one\n"
+  }
+ },
+ {
+  "body": "## Rol\na\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- one\n<!-- agent-dex:lessons:end -->\n\n\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\na\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- one\n<!-- agent-dex:lessons:end -->\n\n\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- one\n"
+  }
+ },
+ {
+  "body": "## Rol\na\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- one\n<!-- agent-dex:lessons:end -->\n## Notas\nafter\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\na\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- one\n<!-- agent-dex:lessons:end -->\n"
+   },
+   {
+    "title": "Notas",
+    "canonical": null,
+    "text": "## Notas\nafter\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- one\n"
+  }
+ },
+ {
+  "body": "## Rol\na\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- one\n<!-- agent-dex:lessons:end -->\ntrailing\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\na\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- one\n<!-- agent-dex:lessons:end -->\ntrailing\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- one\n"
+  }
+ },
+ {
+  "body": "<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": ""
+  }
+ },
+ {
+  "body": "<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": ""
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- x\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n1\n<!-- agent-dex:lessons:end -->\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n2\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n1\n<!-- agent-dex:lessons:end -->\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n2\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:end -->\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:end -->\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "## Rol\r\na\r\n\r\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\r\n- one\r\n<!-- agent-dex:lessons:end -->\r\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\r\na\r\n\r\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\r\n- one\r\n<!-- agent-dex:lessons:end -->\r\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- one\r\n"
+  }
+ },
+ {
+  "body": "## Rol\na\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->  \t\n- one\n<!-- agent-dex:lessons:end --> \t\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\na\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->  \t\n- one\n<!-- agent-dex:lessons:end --> \t\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "- one\n"
+  }
+ },
+ {
+  "body": "## Rol\na\n\n <!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- one\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\na\n\n <!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n- one\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "## Rol\na\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n## Reglas\n- one\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\na\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\n- one\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": "## Reglas\n- one\n"
+  }
+ },
+ {
+  "body": "a\r<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\r<!-- agent-dex:lessons:end -->\r",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\r<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\r<!-- agent-dex:lessons:end -->\r"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "a\n\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": ""
+  }
+ },
+ {
+  "body": "a\n  \n\t\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n  \n\t\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": ""
+  }
+ },
+ {
+  "body": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) --> x\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "a\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) --> x\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "````\ntexto\nx## Reglas\r\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n## Funciones\ntexto\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "````\ntexto\nx## Reglas\r\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n## Funciones\ntexto\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Otra\n## Otra\n```\n## L\u00edmites\n## Rol\n<!-- agent-dex:lessons:end -->\n## Otra\n",
+  "sections": [
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n```\n## L\u00edmites\n## Rol\n<!-- agent-dex:lessons:end -->\n## Otra\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "\n\u0085\nxtexto\n## L\u00edmites\n## Reglas\r\n\u3000\ntexto\n\r\n\u3000\n```\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\n\u0085\nxtexto\n"
+   },
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n\u3000\ntexto\n\r\n\u3000\n```\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "````\n<!-- agent-dex:lessons:end -->\n\r\n## Otra\n```\n## Rol\n\u0085\n## L\u00edmites\n```\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "````\n<!-- agent-dex:lessons:end -->\n\r\n## Otra\n```\n## Rol\n\u0085\n## L\u00edmites\n```\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~\n## Otra\n## L\u00edmites\n## Funciones\n\u3000\n````\n## L\u00edmites\n\u3000\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~\n## Otra\n## L\u00edmites\n## Funciones\n\u3000\n````\n## L\u00edmites\n\u3000\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "\u3000\n## Reglas\r\n## Otra\n````\n## L\u00edmites\n## L\u00edmites\nx",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\u3000\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n````\n## L\u00edmites\n## L\u00edmites\nx"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "\n## L\u00edmites\n## Funciones\n~~~\nx<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n````\ntexto\n## Funciones\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\n"
+   },
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\n~~~\nx<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n````\ntexto\n## Funciones\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Reglas\r\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n\n## Otra\n",
+  "sections": [
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "## L\u00edmites\n## Reglas\r\n\n\u3000\n\u0085\n## Otra\ntexto\n## Rol\n## Reglas\r\n\r\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n\n\u3000\n\u0085\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\ntexto\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n\r\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "\nx## L\u00edmites\n\ntexto\n## Otra\n~~~\n\r\n```\n## L\u00edmites\n~~~\n## L\u00edmites\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\nx## L\u00edmites\n\ntexto\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n~~~\n\r\n```\n## L\u00edmites\n~~~\n"
+   },
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "<!-- agent-dex:lessons:end -->\nx```\n<!-- agent-dex:lessons:end -->\n\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "<!-- agent-dex:lessons:end -->\nx```\n<!-- agent-dex:lessons:end -->\n\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "\u3000\n<!-- agent-dex:lessons:end -->\n<!-- agent-dex:lessons:end -->\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\u3000\n<!-- agent-dex:lessons:end -->\n<!-- agent-dex:lessons:end -->\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "```\n````\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n````\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Reglas\r\ntexto\n<!-- agent-dex:lessons:end -->\n## Otra\n\u0085\n## Otra\n",
+  "sections": [
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\ntexto\n<!-- agent-dex:lessons:end -->\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n\u0085\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "## Otra\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n```\n## L\u00edmites\n## Reglas\r\n\r\n",
+  "sections": [
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n```\n## L\u00edmites\n## Reglas\r\n\r\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "## Reglas\r\n",
+  "sections": [
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "\n<!-- agent-dex:lessons:end -->\n````\n## Funciones\n````\n## Otra\n## Funciones\n## L\u00edmites\n## Funciones\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\n<!-- agent-dex:lessons:end -->\n````\n## Funciones\n````\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\n"
+   },
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "```\n## Otra\n\u3000\n````\n\r\n\u0085\n<!-- agent-dex:lessons:end -->\n~~~\n~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n## Reglas\r\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n## Otra\n\u3000\n````\n\r\n\u0085\n<!-- agent-dex:lessons:end -->\n~~~\n~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "````\n## Otra\n## L\u00edmites\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "````\n## Otra\n## L\u00edmites\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## L\u00edmites\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n````\n<!-- agent-dex:lessons:end -->\n````\n## Reglas\r\n\u3000\n\u0085\n\u0085\n\n",
+  "sections": [
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n<!-- agent-dex:lessons:end -->\n````\n<!-- agent-dex:lessons:end -->\n````\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n\u3000\n\u0085\n\u0085\n\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": ""
+  }
+ },
+ {
+  "body": "````\n```\nxtexto\n```\nx",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "````\n```\nxtexto\n```\nx"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "\u3000\n\n## Rol\n## L\u00edmites\n## Otra\n## Rol\n~~~\n## Reglas\r\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n## Reglas\r\n## Rol\n## Reglas\r\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\u3000\n\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n"
+   },
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n~~~\n## Reglas\r\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n## Reglas\r\n## Rol\n## Reglas\r\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## L\u00edmites\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n\r\n\n## Reglas\r\n",
+  "sections": [
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n\r\n\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "<!-- agent-dex:lessons:end -->\n\n\u3000\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "<!-- agent-dex:lessons:end -->\n\n\u3000\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "```\n\r\n\u3000\n<!-- agent-dex:lessons:end -->\n## Funciones\n<!-- agent-dex:lessons:end -->\n## Funciones\n````\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n\r\n\u3000\n<!-- agent-dex:lessons:end -->\n## Funciones\n<!-- agent-dex:lessons:end -->\n## Funciones\n````\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Funciones\n~~~\n## Reglas\r\n```\n<!-- agent-dex:lessons:end -->\n## Rol\n## Reglas\r\n\u0085\n```\n\u0085\nx\u0085\n",
+  "sections": [
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\n~~~\n## Reglas\r\n```\n<!-- agent-dex:lessons:end -->\n## Rol\n## Reglas\r\n\u0085\n```\n\u0085\nx\u0085\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## L\u00edmites\n## L\u00edmites\nx````\n```\n## Rol\n",
+  "sections": [
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n"
+   },
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\nx````\n```\n## Rol\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "\nx## Rol\n## Reglas\r\n## Rol\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\nx## Rol\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Funciones\n\u0085\n## Funciones\n<!-- agent-dex:lessons:end -->\n\r\n~~~\n## Rol\n",
+  "sections": [
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\n\u0085\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\n<!-- agent-dex:lessons:end -->\n\r\n~~~\n## Rol\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "````\n~~~\n\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "````\n~~~\n\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Otra\n````\n\u3000\n\u0085\n",
+  "sections": [
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n````\n\u3000\n\u0085\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "texto\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "texto\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "\u3000\n\r\n## L\u00edmites\n```\n````\n````\n```\n\r\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\u3000\n\r\n"
+   },
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n```\n````\n````\n```\n\r\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\ntexto\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\ntexto\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Rol\n<!-- agent-dex:lessons:end -->\ntexto\n\u0085\n~~~\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n<!-- agent-dex:lessons:end -->\ntexto\n\u0085\n~~~\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "## Rol\n## Funciones\nx## Reglas\r\n````\n\u0085\n```\n## Otra\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\nx## Reglas\r\n````\n\u0085\n```\n## Otra\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "~~~\n## L\u00edmites\n## Funciones\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\ntexto\n## Otra\n\u3000\ntexto\n## Rol\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "~~~\n## L\u00edmites\n## Funciones\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\ntexto\n## Otra\n\u3000\ntexto\n## Rol\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Reglas\r\ntexto\n~~~\n## Otra\n## Rol\n## Reglas\r\n## Rol\n## L\u00edmites\n",
+  "sections": [
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\ntexto\n~~~\n## Otra\n## Rol\n## Reglas\r\n## Rol\n## L\u00edmites\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n\r\n```\n```\n## Reglas\r\n\u3000\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n\r\n```\n```\n## Reglas\r\n\u3000\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## L\u00edmites\n",
+  "sections": [
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "texto\n## L\u00edmites\n~~~\nx## Funciones\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n## Otra\n\u0085\n## Otra\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "texto\n"
+   },
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n~~~\nx## Funciones\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n## Otra\n\u0085\n## Otra\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "\n## Otra\n```\ntexto\n\n````\n## Funciones\ntexto\n~~~\n\n## Reglas\r\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n```\ntexto\n\n````\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\ntexto\n~~~\n\n## Reglas\r\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "\r\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\r\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "\r\n## Rol\n\u0085\n## Otra\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\r\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n\u0085\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\nxtexto\n## L\u00edmites\n\r\n<!-- agent-dex:lessons:end -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\nxtexto\n## L\u00edmites\n\r\n<!-- agent-dex:lessons:end -->\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "\u0085\n## Rol\n\u3000\n## Reglas\r\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n## Otra\n## Funciones\n~~~\n<!-- agent-dex:lessons:end -->\n````\n\u0085\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\u0085\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n\u3000\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\n~~~\n<!-- agent-dex:lessons:end -->\n````\n\u0085\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n\u3000\n## Rol\n## Funciones\n## Otra\n## L\u00edmites\n## Reglas\r\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n\u3000\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n"
+   },
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "```\n\u3000\n\r\n~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n## Otra\n```\n\u3000\n## Rol\n## L\u00edmites\n## Funciones\n\u3000\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n\u3000\n\r\n~~~\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n## Otra\n```\n\u3000\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n"
+   },
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\n\u3000\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "<!-- agent-dex:lessons:end -->\n\u0085\ntexto\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "<!-- agent-dex:lessons:end -->\n\u0085\ntexto\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "## Otra\n\ntexto\n",
+  "sections": [
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n\ntexto\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Otra\ntexto\n## Reglas\r\n```\n<!-- agent-dex:lessons:end -->\n<!-- agent-dex:lessons:end -->\nx## Funciones\n## Funciones\n```\n",
+  "sections": [
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\ntexto\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n```\n<!-- agent-dex:lessons:end -->\n<!-- agent-dex:lessons:end -->\nx## Funciones\n## Funciones\n```\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Otra\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n## Reglas\r\n\r\n",
+  "sections": [
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n\r\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "\r\nxtexto\n\n## Reglas\r\n```\n<!-- agent-dex:lessons:end -->\n## Rol\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "\r\nxtexto\n\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n```\n<!-- agent-dex:lessons:end -->\n## Rol\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n```\n<!-- agent-dex:lessons:end -->\n\u3000\n````\n## Otra\n\n## Otra\n## Otra\n## L\u00edmites\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n```\n<!-- agent-dex:lessons:end -->\n\u3000\n````\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n"
+   },
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "## Rol\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n\n## L\u00edmites\n## Funciones\n~~~\nx\r\n```\n## Otra\n~~~\n## Otra\n",
+  "sections": [
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n\n"
+   },
+   {
+    "title": "L\u00edmites",
+    "canonical": "limites",
+    "text": "## L\u00edmites\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\n~~~\nx\r\n```\n## Otra\n~~~\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n"
+   }
+  ],
+  "block": {
+   "error": true
+  }
+ },
+ {
+  "body": "x## Reglas\r\n## Reglas\r\n## Funciones\n## Rol\n## Funciones\n````\nxxtexto\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "x## Reglas\r\n"
+   },
+   {
+    "title": "Reglas",
+    "canonical": "reglas",
+    "text": "## Reglas\r\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\n"
+   },
+   {
+    "title": "Rol",
+    "canonical": "rol",
+    "text": "## Rol\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\n````\nxxtexto\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "```\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n````\n## Otra\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "```\n<!-- agent-dex:lessons:start (no editar a mano; lo gestiona el Gimnasio) -->\n````\n"
+   },
+   {
+    "title": "Otra",
+    "canonical": null,
+    "text": "## Otra\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "x<!-- agent-dex:lessons:end -->\n````\n",
+  "sections": [
+   {
+    "title": null,
+    "canonical": "rol",
+    "text": "x<!-- agent-dex:lessons:end -->\n````\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ },
+ {
+  "body": "## Funciones\n## Funciones\n",
+  "sections": [
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\n"
+   },
+   {
+    "title": "Funciones",
+    "canonical": "funciones",
+    "text": "## Funciones\n"
+   }
+  ],
+  "block": {
+   "error": false,
+   "inner": null
+  }
+ }
+]

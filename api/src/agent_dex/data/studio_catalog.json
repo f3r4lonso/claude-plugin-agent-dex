@@ -1,0 +1,86 @@
+{
+  "verified_on": "2026-10-29",
+  "sources": [
+    "https://code.claude.com/docs/en/sub-agents",
+    "https://code.claude.com/docs/en/skills",
+    "https://code.claude.com/docs/en/tools-reference",
+    "https://code.claude.com/docs/en/permission-modes",
+    "https://code.claude.com/docs/en/model-config",
+    "https://code.claude.com/docs/en/settings"
+  ],
+  "fields": [
+    {"name": "name", "status": "verified", "notes": "Obligatorio. Identificador de hasta 256 caracteres; no puede contener ':' ni empezar por '-'. El nombre del archivo no tiene que coincidir."},
+    {"name": "description", "status": "verified", "notes": "Obligatorio. Cuándo debe Claude delegar en este agente."},
+    {"name": "tools", "status": "verified", "notes": "Texto separado por comas o lista YAML. Si falta, hereda todas las herramientas disponibles para subagentes."},
+    {"name": "disallowedTools", "status": "verified", "notes": "Mismo formato que tools; quita herramientas de la lista heredada o indicada."},
+    {"name": "model", "status": "verified", "notes": "Alias (sonnet, opus, haiku, fable), id completo claude-... o inherit."},
+    {"name": "permissionMode", "status": "verified", "notes": "Uno de los modos verificados. Se ignora en agentes que vienen de un plugin."},
+    {"name": "skills", "status": "verified", "notes": "Lista de skills que se cargan al iniciar el subagente."},
+    {"name": "mcpServers", "status": "verified", "notes": "Lista de nombres o definiciones en línea. Se ignora en agentes de plugin."},
+    {"name": "hooks", "status": "verified", "notes": "Hooks del ciclo de vida solo para este subagente. Se ignora en agentes de plugin."},
+    {"name": "color", "status": "verified", "notes": "Uno de: red, blue, green, yellow, purple, orange, pink, cyan."},
+    {"name": "maxTurns", "status": "verified", "notes": "Máximo de turnos antes de que el subagente se detenga."},
+    {"name": "memory", "status": "verified", "notes": "user, project o local."},
+    {"name": "background", "status": "verified", "notes": "true mantiene el subagente en segundo plano."},
+    {"name": "effort", "status": "verified", "notes": "low, medium, high, xhigh o max; depende del modelo."},
+    {"name": "isolation", "status": "verified", "notes": "Solo el valor worktree."},
+    {"name": "autoCompactWindow", "status": "verified", "notes": "Número de tokens entre 100000 y 1000000."},
+    {"name": "omitClaudeMd", "status": "verified", "notes": "true omite los CLAUDE.md."},
+    {"name": "initialPrompt", "status": "verified", "notes": "Primer mensaje automático cuando el agente corre como sesión principal."},
+    {"name": "experimental", "status": "verified", "notes": "Mapa con claves experimentales (cacheTtl: 5m o 1h)."}
+  ],
+  "skill_fields": [
+    {"name": "name", "status": "verified", "notes": "Opcional; por defecto el nombre de la carpeta."},
+    {"name": "description", "status": "verified", "notes": "Recomendado; se recorta a 1.536 caracteres junto con when_to_use."},
+    {"name": "allowed-tools", "status": "verified", "notes": "Herramientas preaprobadas durante el turno."},
+    {"name": "disable-model-invocation", "status": "verified", "notes": "true: solo la persona puede invocarla."}
+  ],
+  "tools": [
+    {"name": "Read", "risk": "Lee archivos. No cambia nada.", "grants": "files", "readonly": true},
+    {"name": "Grep", "risk": "Busca texto dentro de archivos. No cambia nada.", "grants": "files", "readonly": true},
+    {"name": "Glob", "risk": "Busca archivos por nombre. No cambia nada.", "grants": "files", "readonly": true},
+    {"name": "Edit", "risk": "Modifica archivos existentes.", "grants": "files", "readonly": false},
+    {"name": "Write", "risk": "Crea o reemplaza archivos completos.", "grants": "files", "readonly": false},
+    {"name": "NotebookEdit", "risk": "Modifica celdas de cuadernos Jupyter.", "grants": "files", "readonly": false},
+    {"name": "Bash", "risk": "Ejecuta comandos en tu equipo: puede hacer casi cualquier cosa.", "grants": "commands", "readonly": false},
+    {"name": "PowerShell", "risk": "Ejecuta comandos de PowerShell en tu equipo: puede hacer casi cualquier cosa.", "grants": "commands", "readonly": false},
+    {"name": "WebFetch", "risk": "Descarga el contenido de una página web.", "grants": "network", "readonly": true},
+    {"name": "WebSearch", "risk": "Busca en internet.", "grants": "network", "readonly": true},
+    {"name": "Agent", "risk": "Lanza otros agentes que trabajan por su cuenta (antes se llamaba Task).", "grants": "none", "readonly": false},
+    {"name": "Task", "risk": "Nombre antiguo de Agent: lanza otros agentes.", "grants": "none", "readonly": false},
+    {"name": "TodoWrite", "risk": "Lleva una lista de tareas de la sesión. No toca tus archivos.", "grants": "none", "readonly": false},
+    {"name": "Skill", "risk": "Ejecuta una skill dentro de la conversación.", "grants": "none", "readonly": false}
+  ],
+  "mcp_rule": {
+    "pattern": "mcp__*",
+    "grants": "external",
+    "risk": "Herramienta de un servicio externo conectado (MCP): puede leer o cambiar datos fuera de tu equipo.",
+    "readonly": false
+  },
+  "models": {
+    "aliases": ["sonnet", "opus", "haiku", "fable", "inherit"],
+    "id_pattern": "^claude-[a-z0-9]+(-[a-z0-9]+)*(\\[1m\\])?$",
+    "notes": "inherit usa el modelo de la conversación. Sufijo [1m] opcional para contexto de 1M."
+  },
+  "colors": ["red", "blue", "green", "yellow", "purple", "orange", "pink", "cyan"],
+  "permission_modes": [
+    {"name": "default", "status": "verified", "rank": 1, "description": "Pregunta siempre antes de editar archivos o ejecutar comandos (el modo manual)."},
+    {"name": "acceptEdits", "status": "verified", "rank": 2, "description": "Acepta ediciones de archivos y comandos comunes de carpetas sin preguntar."},
+    {"name": "plan", "status": "verified", "rank": 0, "description": "Solo investiga y propone un plan; no edita hasta que lo apruebes."},
+    {"name": "auto", "status": "verified", "rank": 3, "description": "Actúa sin preguntar de forma rutinaria; un revisor automático vigila las acciones."},
+    {"name": "dontAsk", "status": "verified", "rank": 0, "description": "Rechaza todo lo que pediría permiso; solo corre lo ya aprobado y las lecturas."},
+    {"name": "bypassPermissions", "status": "verified", "rank": 4, "description": "Salta todos los permisos y avisos de seguridad. Peligroso: solo en entornos aislados."}
+  ],
+  "name_rule": {
+    "pattern": "^[^:\\s-][^:\\s]{0,255}$",
+    "verified_text": "Hasta 256 caracteres, sin ':' y sin empezar por '-'.",
+    "studio_recommended_pattern": "^[a-z0-9][a-z0-9-]{0,63}$",
+    "notes": "La documentación no exige minúsculas; el Estudio recomienda minúsculas, números y guiones (así son los agentes observados)."
+  },
+  "scopes": {
+    "agents": ["managed", "cli_agents_flag", "project", "user", "plugin"],
+    "agents_notes": "Con el mismo nombre gana el de mayor prioridad: organización, bandera --agents, proyecto (.claude/agents), usuario (~/.claude/agents), plugin.",
+    "skills": ["enterprise", "user", "project"],
+    "skills_notes": "Skills: empresa sobre personal sobre proyecto; las de plugin llevan prefijo y no chocan."
+  }
+}

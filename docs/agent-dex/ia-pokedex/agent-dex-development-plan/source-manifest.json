@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1",
+  "recordedOn": "2026-10-25",
+  "sourceDirectory": "..",
+  "scope": "All files present directly in ia-pokedex before agent-dex-development-plan was created; all eight Markdown documents fully read by the team, all six PNG mockups visually inspected by primary/UI reviewers.",
+  "files": [
+    {
+      "name": "00 · Resumen y estado.md",
+      "sha256": "aec42fc9ce5acb32084a7b30d1fcdb251efb4416d3680cbe566ac6c003e98fac"
+    },
+    {
+      "name": "backend-and-infrastructure-plan.md",
+      "sha256": "7c8922c8d9610067e4dddbdfa6e3e772c3ec2b995825ef73fae849f137b073fd"
+    },
+    {
+      "name": "evaluation-and-improvement.md",
+      "sha256": "28dd4a9a447c580bac198dff28cf53c8d2906f538e108785723c921b901b72a7"
+    },
+    {
+      "name": "frontend-plan.md",
+      "sha256": "87023e18d86d00a316e866a9f0adc480376086e930597ad66a4f7f7f2b7366f0"
+    },
+    {
+      "name": "implementation-brief.md",
+      "sha256": "04887af35a3bfdef4e4056c8e6ed4bb83400d6fb17d16500e494fdc14ccac8b8"
+    },
+    {
+      "name": "p1-workshop.png",
+      "sha256": "a87e596a616d5e6de63d2764e65c593d46aec3f2a9f0bd13cb0d9b542f5aedb9"
+    },
+    {
+      "name": "p2-cliente.png",
+      "sha256": "52bd430337ff7c417592040166e3697976c0282068570662c9390154ba069306"
+    },
+    {
+      "name": "p3-ficha.png",
+      "sha256": "2cb842bbed28cfd69a6588fe2e9e16bd07050a72942b81d6fad34699864575d7"
+    },
+    {
+      "name": "p4-gym.png",
+      "sha256": "e2a0fe51c531c82e767ae1a9a97333b938f092a1a2b96b9b3196a27db7935622"
+    },
+    {
+      "name": "p5-estilo.png",
+      "sha256": "84a5b21f87617a60d464d0f740f598acc9c8d851cb3fa7e7d14bddfed61aa172"
+    },
+    {
+      "name": "p6-matriz.png",
+      "sha256": "2485e4de4f53d2f2c25b3ea0a2b9e5b4f3cdd8f0109edc6add4bef5181b54de9"
+    },
+    {
+      "name": "project-definition.md",
+      "sha256": "ce03f853a47b9ef220ea50a9a066f91b90ddc2756c005419d5944b57f27ea85f"
+    },
+    {
+      "name": "README.md",
+      "sha256": "4e33bc6761e94d3dcd3f00ce4ecd0a5fc0cef03a9332772cb485a6054c664e8a"
+    },
+    {
+      "name": "review-and-readiness.md",
+      "sha256": "e0e6634748001a2153c7c25a8ec64837e957e8bbe6108b67e970f490c61875f0"
+    }
+  ]
+}

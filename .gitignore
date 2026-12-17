@@ -7,3 +7,6 @@ test-results/
 .credentials.json
 auth.json
 .claude/settings.local.json
+
+# Datos locales (base de datos de AGENT DEX)
+/data/

@@ -13,19 +13,35 @@ export type Live = {
   workflowRuns: Record<string, WorkflowRun>;
   announcement: string;
   dexVersion: number; // bumps when the resource list may have changed
+  /** Last agent-file event from the hub. `seq` grows on every event so a consumer can react to each one. */
+  agentEvents: { seq: number; last: AgentEvent | null };
 };
 
-let state: Live = {
-  connected: false,
-  statuses: {},
-  inbox: [],
-  sessions: {},
-  events: {},
-  deltas: {},
-  workflowRuns: {},
-  announcement: "",
-  dexVersion: 0,
+export type AgentEvent = {
+  topic: "agent.changed" | "agent.external_change" | "agent.conflict";
+  id: string;
+  hash?: string;
+  source?: string;
+  versionId?: string;
+  currentHash?: string;
 };
+
+export function initialLive(): Live {
+  return {
+    connected: false,
+    statuses: {},
+    inbox: [],
+    sessions: {},
+    events: {},
+    deltas: {},
+    workflowRuns: {},
+    announcement: "",
+    dexVersion: 0,
+    agentEvents: { seq: 0, last: null },
+  };
+}
+
+let state: Live = initialLive();
 
 const listeners = new Set<() => void>();
 
@@ -41,6 +57,7 @@ export function useLive<T>(selector: (s: Live) => T): T {
       return () => listeners.delete(cb);
     },
     () => selector(state),
+    () => selector(state), // server snapshot: lets components using useLive render statically (tests)
   );
 }
 
@@ -56,6 +73,11 @@ export function refreshInbox() {
 
 type Msg = {
   topic: string;
+  id?: string;
+  hash?: string;
+  source?: string;
+  version_id?: string;
+  current_hash?: string;
   agent?: string;
   state?: LiveState["state"];
   since?: number | null;
@@ -67,8 +89,50 @@ type Msg = {
   run?: WorkflowRun;
 };
 
+const str = (v: unknown): string | undefined => (typeof v === "string" ? v : undefined);
+
+/**
+ * Pure reducer for the three agent-file topics. Unknown topics and malformed messages return the same object.
+ * Only `agent.changed` bumps `dexVersion` (the Dex and the Sala refetch their lists).
+ */
+export function applyAgentEvent(s: Live, msg: Msg): Live {
+  if (!msg || typeof msg !== "object") return s;
+  const id = str(msg.id);
+  if (!id) return s;
+  let last: AgentEvent;
+  if (msg.topic === "agent.changed") {
+    last = { topic: "agent.changed", id };
+    const hash = str(msg.hash);
+    const source = str(msg.source);
+    const versionId = str(msg.version_id);
+    if (hash !== undefined) last.hash = hash;
+    if (source !== undefined) last.source = source;
+    if (versionId !== undefined) last.versionId = versionId;
+  } else if (msg.topic === "agent.external_change") {
+    const currentHash = str(msg.current_hash);
+    if (currentHash === undefined) return s;
+    last = { topic: "agent.external_change", id, currentHash };
+  } else if (msg.topic === "agent.conflict") {
+    last = { topic: "agent.conflict", id };
+  } else {
+    return s;
+  }
+  return {
+    ...s,
+    dexVersion: msg.topic === "agent.changed" ? s.dexVersion + 1 : s.dexVersion,
+    agentEvents: { seq: s.agentEvents.seq + 1, last },
+  };
+}
+
 function handle(msg: Msg) {
   switch (msg.topic) {
+    case "agent.changed":
+    case "agent.external_change":
+    case "agent.conflict": {
+      const next = applyAgentEvent(state, msg);
+      if (next !== state) set(next);
+      break;
+    }
     case "status": {
       if (!msg.agent || !msg.state) return;
       const next: LiveState = { state: msg.state, since: msg.since ?? null, detail: msg.detail ?? null };

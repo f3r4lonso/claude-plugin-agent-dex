@@ -2,6 +2,14 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). Versionado [SemVer](https://semver.org/lang/es/).
 
+## [Sin publicar]
+
+### Añadido
+- **Consola de Claude:** panel inferior, disponible en todas las vistas (botón *Consola* en la barra de estado o Ctrl + `), con una única sesión compartida que se puede ocultar sin cerrarla. Es una terminal que ejecuta el Claude Code real (`claude`) en la carpeta del proyecto, con tu sesión y tus permisos. Solo arranca `claude`, nunca una shell general; hasta 3 consolas a la vez. Usa xterm.js y, en Windows, pywinpty.
+
+### Cambiado
+- Los chats y tareas solo pre-aprueban las herramientas de lectura (Read, Glob, Grep) que declare el agente; sin lista, las tres; cualquier otra herramienta pide permiso.
+
 ## [0.1.0-beta.1] - 2026-10-29
 
 Primera beta jugable.

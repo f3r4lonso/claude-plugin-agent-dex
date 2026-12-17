@@ -217,9 +217,18 @@ Panel lateral dentro del Creador y de la Ficha: campo con la idea → lista de r
 - Paso 3: todas las animaciones en cuadrícula; guardar en la ficha.
 - Sin clave: banner "Configura tu clave en Ajustes para generar. Puedes seguir con un arquetipo".
 
+### 4.11b Personalidad y estilos (añadido el 2026-11-02, en diseño)
+
+Detalle y maquetas en [`personalidad-y-estilos-diseno.md`](personalidad-y-estilos-diseno.md) (2.6 y 3.6).
+
+- **Estudio, pestaña Personalidad:** «Sin personalidad» es la opción predeterminada; elegir una de partida o crear la propia; vista previa por plantilla; el archivo resultante muestra el bloque añadido.
+- **Estilos:** cuadrícula con el estilo incluido (Clásico) y los instalados; **[Importar]** (carpeta o zip, con vista previa y confirmación) y **[Crear un estilo]** (asistente de 4 pasos). Selector de estilo y personaje en la Apariencia de cada agente.
+- Ficha de agente: la línea «Personalidad: meticuloso» solo aparece si el agente tiene una; si no, se oculta.
+- El paso ① «Personaje» de 4.11 pasa a elegir **estilo** y personaje; generar con IA es una vía más junto a subir imágenes propias y usar un estilo importado.
+
 ### 4.12 Ajustes
 
-Secciones: **Clientes** (rutas detectadas, editables) · **Claves de imagen** (añadir, probar, borrar; estado "guardada en el almacén seguro") · **Permisos por defecto** · **Presupuestos** · **Apariencia** (tema, reducir movimiento, tamaño de texto) · **Acerca de** (versión y estado de cada función).
+Secciones: **Clientes** (rutas detectadas, editables) · **Claves de imagen** (añadir, probar, borrar; estado "guardada en el almacén seguro") · **Permisos por defecto** · **Presupuestos** · **Apariencia** (tema, reducir movimiento, tamaño de texto, estilo de la colección) · **Acerca de** (versión y estado de cada función).
 
 ### 4.13 Pantalla de bienvenida (primera vez)
 

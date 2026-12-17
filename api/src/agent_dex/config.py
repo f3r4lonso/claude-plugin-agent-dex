@@ -15,6 +15,14 @@ MAX_BUDGET_CAP_USD = 5.0
 WORKFLOW_BUDGET_CAP_USD = 10.0
 MAX_MESSAGE_CHARS = 20_000
 
+# Estudio test chat: tighter caps than the normal chat, enforced by the server.
+STUDIO_TEST_DEFAULT_BUDGET_USD = 0.25
+STUDIO_TEST_MAX_BUDGET_USD = 5.0
+STUDIO_TEST_DEFAULT_TURNS = 5
+STUDIO_TEST_MAX_TURNS = 25
+STUDIO_TEST_MAX_LIVE_PER_AGENT = 3
+STUDIO_TEST_MAX_LIVE_GLOBAL = 5
+
 
 @dataclass(frozen=True)
 class Settings:
@@ -27,6 +35,10 @@ class Settings:
     @property
     def db_path(self) -> Path:
         return self.data_dir / "agent-dex.sqlite3"
+
+    @property
+    def styles_dir(self) -> Path:
+        return self.data_dir / "styles"
 
     @property
     def captures_path(self) -> Path:

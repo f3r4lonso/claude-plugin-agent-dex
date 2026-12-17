@@ -7,6 +7,9 @@ import { Bandeja } from "./views/Bandeja";
 import { ResourceView } from "./views/Resource";
 import { Glosario } from "./views/Glosario";
 import { Workflows } from "./views/Workflows";
+import { onHashChange, setLastHash } from "./navGuard";
+import { Estudio } from "./views/Estudio/Estudio";
+import { ConsoleDock } from "./ConsoleDock";
 import { Ajustes, Planned, PLANNED } from "./views/Misc";
 
 type Route = { name: string; param?: string; query: URLSearchParams };
@@ -18,10 +21,25 @@ function parseRoute(): Route {
   return { name: name || "dex", param, query: new URLSearchParams(search) };
 }
 
+function safeDecode(s: string): string {
+  try {
+    return decodeURIComponent(s);
+  } catch {
+    return s;
+  }
+}
+
 function useRoute(): Route {
   const [route, setRoute] = useState(parseRoute);
   useEffect(() => {
-    const on = () => setRoute(parseRoute());
+    const env = {
+      getHash: () => window.location.hash,
+      replaceHash: (h: string) => window.history.replaceState(null, "", h || "#"),
+    };
+    setLastHash(window.location.hash);
+    const on = () => {
+      if (onHashChange(env).route) setRoute(parseRoute());
+    };
     window.addEventListener("hashchange", on);
     return () => window.removeEventListener("hashchange", on);
   }, []);
@@ -47,6 +65,22 @@ export function App() {
   const announcement = useLive((s) => s.announcement);
   const [serviceDown, setServiceDown] = useState(false);
 
+  const [dockOpen, setDockOpen] = useState(false);
+  const [dockStarted, setDockStarted] = useState(false);
+  const toggleDock = () => {
+    setDockStarted(true);
+    setDockOpen((o) => !o);
+  };
+  useEffect(() => {
+    const on = (e: KeyboardEvent) => {
+      if (e.ctrlKey && e.key === "`") {
+        e.preventDefault();
+        toggleDock();
+      }
+    };
+    window.addEventListener("keydown", on);
+    return () => window.removeEventListener("keydown", on);
+  }, []);
   useEffect(() => {
     connectLive();
   }, []);
@@ -82,11 +116,14 @@ export function App() {
     case "workflows": view = <Workflows />; break;
     case "ajustes": view = <Ajustes />; break;
     case "resource": view = route.param ? <ResourceView id={route.param} key={route.param} /> : <Dex />; break;
+    case "estudio":
+      view = route.param ? <Estudio id={safeDecode(route.param)} key={route.param} /> : <Planned id="estudio" />;
+      break;
     default: view = route.name in PLANNED ? <Planned id={route.name} /> : <Dex />;
   }
 
   return (
-    <div className="shell">
+    <div className={`shell${dockOpen ? " dock-open" : ""}`}>
       <a className="skip" href="#main">Saltar al contenido</a>
       <header className="topbar">
         <a href="#/dex" className="brand">
@@ -109,12 +146,18 @@ export function App() {
           {serviceDown ? "El servicio local se detuvo. Vuelve a ejecutar /agent-dex:abrir." : "Reconectando con el servicio local…"}
         </div>
       )}
-      <main id="main" className="main" tabIndex={-1}>{view}</main>
+      <main id="main" className="main" tabIndex={-1}>
+        {view}
+      </main>
       <footer className="statusbar">
         <span>● {working} trabajando</span>
         <span>⏸ {waiting + inbox.length > 0 ? `${inbox.length} pendientes` : "sin pendientes"}</span>
+        <button type="button" className="dock-toggle" onClick={toggleDock} aria-expanded={dockOpen} title="Ctrl + `">
+          ›_ Consola {dockOpen ? "▾" : "▴"}
+        </button>
         <span className={connected ? "ok" : "bad"}>{connected ? "conectado" : "sin conexión"}</span>
       </footer>
+      {dockStarted && <ConsoleDock open={dockOpen} onHide={() => setDockOpen(false)} />}
       <div className="sr-only" aria-live="polite" role="status">{announcement}</div>
     </div>
   );
